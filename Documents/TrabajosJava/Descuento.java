@@ -4,7 +4,9 @@ public class Descuento{
         
     Scanner scanner  = new Scanner(System.in);
 
-    final double DESC = 0.10f;
+    final double DISCOUNT = 0.10f;
+
+    double resultadoFinal, total, diferencia;
 
     System.out.println("INGRESE EL PRECIO DEL PRIMER PRODUCTO");
     double producto_1 = scanner.nextDouble();
@@ -20,6 +22,17 @@ public class Descuento{
 
     System.out.println("INGRESE EL PRECIO DEL QUINTO PRODUCTO");
     double producto_5 = scanner.nextDouble();
+
+    total = producto_1 + producto_2 + producto_3 + producto_4 + producto_5;
+
+    diferencia = DISCOUNT * total;
+
+    resultadoFinal = total - diferencia;
+
+    System.out.println("EL descuento que se aplico fue" + diferencia);
+    System.out.println("EL total a pagar es: " + resultadoFinal); 
+
+
 
 
 
